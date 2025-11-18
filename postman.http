@@ -1,0 +1,27 @@
+### Get all todos
+GET http://localhost:5000/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.
+eyJ1c2VySWQiOjEsInVzZXJuYW1lIjoiam9obiIsImlhdCI6MTY5NTI5MDQyMn0.
+dQw4w9WgXcQY3nQeAbS5u7fX_Z4k_9K3QzN0uF8k
+role:admin
+
+
+### Post a new todo
+POST http://localhost:5000/create
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.
+eyJ1c2VySWQiOjEsInVzZXJuYW1lIjoiam9obiIsImlhdCI6MTY5NTI5MDQyMn0.
+dQw4w9WgXcQY3nQeAbS5u7fX_Z4k_9K3QzN0uF8k
+role:user
+
+{
+  "todo": "Learn Node.js"
+}
+
+### Get all todos
+DELETE http://localhost:5000/delete/68d8482ec21c504970693164
+Content-Type: application/json
+
+### Get all todos
+GET http://localhost:5000/68dacdb1920108f1142393ff
+Content-Type: application/json
